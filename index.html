@@ -79,8 +79,105 @@
                 }
             }
         }
+
+
+function loadSlideshow(images, imageId, captionId, interval = 3000) {
+
+    const img = document.getElementById(imageId);
+    const caption = document.getElementById(captionId);
+
+    if (!img || !caption || !images.length) {
+        console.error("Gallery element not found:", imageId);
+        return;
+    }
+
+    let index = 0;
+
+    function showImage() {
+        img.src = images[index].path;
+        img.alt = images[index].alt || images[index].name;
+        caption.textContent = images[index].name;
+
+        index = (index + 1) % images.length;
+    }
+
+    showImage();
+    setInterval(showImage, interval);
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    loadSlideshow(machine_images, "machine-slide", "machine-caption", 4000);
+    loadSlideshow(job_images, "job-slide", "job-caption", 3000);
+});
+const job_images =[
+  {
+    "name": "Bush",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Bush.png",
+    "alt": "Bush Machined Component"
+  },
+  {
+    "name": "Coupling",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Coupling.png",
+    "alt": "Coupling Component"
+  },
+  {
+    "name": "Degree Sleeves",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Degree%20Sleeves.png",
+    "alt": "Degree Sleeves Component"
+  },
+  {
+    "name": "Flange",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Flange.png",
+    "alt": "Flange Component"
+  },
+  {
+    "name": "Gear Box",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Gear%20Box.png",
+    "alt": "Gear Box Component"
+  },
+  {
+    "name": "Joint Degree",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Joint%20Degree.png",
+    "alt": "Joint Degree Component"
+  },
+  {
+    "name": "Roller Shaft",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Roller%20Shaft.png",
+    "alt": "Roller Shaft Component"
+  },
+  {
+    "name": "Shafts",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Shafts.png",
+    "alt": "Shaft Components"
+  }
+]
+
+
+const machine_images = [
+  {
+    "name": "BFW V5",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/machine_images/BFW_V5.png",
+    "alt": "BFW V5 CNC Machine"
+  },
+  {
+    "name": "BFW V9",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/machine_images/BFW_V9.png",
+    "alt": "BFW V9 VMC Machine"
+  },
+  {
+    "name": "Smart Machine",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/machine_images/smart.png",
+    "alt": "Smart CNC Machine"
+  }
+]
+
+
     </script>
 </head>
+
+
+
+
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
     <!-- Top Bar -->
@@ -321,55 +418,93 @@
         </div>
     </section>
 
-    <!-- Gallery Section -->
-    <section id="gallery" class="py-20 px-4 bg-slate-900 text-white">
-        <div class="max-w-7xl mx-auto space-y-12">
-            <div class="text-center space-y-3">
-                <span class="text-xs font-bold text-brandGreen uppercase tracking-widest">Visual Showcase</span>
-                <h2 class="text-3xl font-bold">Machines & Jobs Done Gallery</h2>
-                <p class="text-slate-400 max-w-xl mx-auto">Explore high-precision machined components, assemblies, molds, and our production floor setup.</p>
-            </div>
+<!-- Gallery Section -->
+<section id="gallery" class="py-20 px-4 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto">
 
-            <!-- Image Grid Cards -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Gallery Item 1 -->
-                <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 group">
-                    <div class="h-64 overflow-hidden bg-slate-900 relative">
-                        <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=80" alt="VMC Machining Setup at D&D Engineering Pune" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                        <span class="absolute top-3 right-3 bg-brandBlue text-xs px-3 py-1 rounded-full font-medium">Machinery</span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="font-bold text-lg mb-1">VMC Production Setup</h3>
-                        <p class="text-slate-400 text-sm">High performance BFW VMC setup for complex milling and micron-level precision.</p>
-                    </div>
-                </div>
-
-                <!-- Gallery Item 2 -->
-                <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 group">
-                    <div class="h-64 overflow-hidden bg-slate-900 relative">
-                        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80" alt="Precision Industrial Components Manufactured by D&D Engineering" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                        <span class="absolute top-3 right-3 bg-brandGreen text-xs px-3 py-1 rounded-full font-medium">Job Work</span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="font-bold text-lg mb-1">Precision Industrial Components</h3>
-                        <p class="text-slate-400 text-sm">Custom engineered metal components manufactured to exacting tolerance limits.</p>
-                    </div>
-                </div>
-
-                <!-- Gallery Item 3 -->
-                <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 group">
-                    <div class="h-64 overflow-hidden bg-slate-900 relative">
-                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80" alt="Critical Dies and Fixtures" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                        <span class="absolute top-3 right-3 bg-brandGreen text-xs px-3 py-1 rounded-full font-medium">Tool Room</span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="font-bold text-lg mb-1">Critical Dies & Fixtures</h3>
-                        <p class="text-slate-400 text-sm">Specialized tooling parts manufactured for automation and packaging lines.</p>
-                    </div>
-                </div>
-            </div>
+        <div class="text-center mb-12">
+            <span class="text-xs font-bold text-brandGreen uppercase tracking-widest">
+                Visual Showcase
+            </span>
+            <h2 class="text-4xl font-bold mt-2">
+                Machines & Jobs Done Gallery
+            </h2>
+            <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
+                Explore high-precision machined components, assemblies, molds,
+                and our production floor setup.
+            </p>
         </div>
-    </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+            <!-- Card 1 : Machinery Slideshow -->
+            <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-lg">
+                <div class="relative">
+                    <img id="machine-slide"
+                         class="w-full h-80 object-cover transition-all duration-500">
+
+                    <span class="absolute top-4 right-4 bg-brandBlue text-white px-4 py-1 rounded-full text-sm font-semibold">
+                        Machinery
+                    </span>
+                </div>
+
+                <div class="p-6">
+                    <h3 id="machine-caption" class="font-bold text-2xl mb-2">
+                        VMC Production Setup
+                    </h3>
+                    <p class="text-slate-400">
+                        High performance CNC & VMC machinery for precision manufacturing and micron-level machining.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 : Jobs Completed Slideshow -->
+            <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-lg">
+                <div class="relative">
+                    <img id="job-slide"
+                         class="w-full h-80 object-cover transition-all duration-500">
+
+                    <span class="absolute top-4 right-4 bg-brandGreen text-white px-4 py-1 rounded-full text-sm font-semibold">
+                        Job Work
+                    </span>
+                </div>
+
+                <div class="p-6">
+                    <h3 id="job-caption" class="font-bold text-2xl mb-2">
+                        Precision Industrial Components
+                    </h3>
+                    <p class="text-slate-400">
+                        Custom engineered and machined components built to exact customer specifications.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 : Fixed Image -->
+            <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-lg group">
+                <div class="relative overflow-hidden">
+                    <img
+                        src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+                        alt="Tool Room"
+                        class="w-full h-80 object-cover group-hover:scale-105 transition duration-500">
+
+                    <span class="absolute top-4 right-4 bg-brandGreen text-white px-4 py-1 rounded-full text-sm font-semibold">
+                        Tool Room
+                    </span>
+                </div>
+
+                <div class="p-6">
+                    <h3 class="font-bold text-2xl mb-2">
+                        Critical Dies & Fixtures
+                    </h3>
+                    <p class="text-slate-400">
+                        Specialized tooling parts, dies, jigs and fixtures manufactured for automation and packaging industries.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
 
     <!-- Team Strength Section -->
     <section class="py-16 px-4 max-w-7xl mx-auto">
@@ -476,6 +611,20 @@
         btn.addEventListener('click', () => {
             menu.classList.toggle('hidden');
         });
+
+        loadSlideshow(
+        machine_images,
+        "machine-slide",
+        "machine-caption",
+        4000
+    );
+
+    loadSlideshow(
+        job_images,
+        "job-slide",
+        "job-caption",
+        3000
+    );
     </script>
 </body>
 </html>
