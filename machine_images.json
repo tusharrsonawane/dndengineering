@@ -1,0 +1,17 @@
+[
+  {
+    "name": "BFW V5",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/machine_images/BFW_V5.png",
+    "alt": "BFW V5 CNC Machine"
+  },
+  {
+    "name": "BFW V9",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/machine_images/BFW_V9.png",
+    "alt": "BFW V9 VMC Machine"
+  },
+  {
+    "name": "Smart Machine",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/machine_images/smart.png",
+    "alt": "Smart CNC Machine"
+  }
+]
