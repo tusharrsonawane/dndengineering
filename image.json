@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Bush",
+    "imagePath": "modified/Bush.jpeg",
+    "alt": "Industrial mechanical bush component"
+  },
+  {
+    "name": "Coupling",
+    "imagePath": "modified/Coupling.jpeg",
+    "alt": "Mechanical shaft coupling component"
+  },
+  {
+    "name": "Degree Sleeves",
+    "imagePath": "modified/Degree Sleeves.jpeg",
+    "alt": "Industrial degree sleeves component"
+  },
+  {
+    "name": "Flange",
+    "imagePath": "modified/Flange.jpeg",
+    "alt": "Industrial mechanical flange component"
+  },
+  {
+    "name": "Gear Box",
+    "imagePath": "modified/Gear Box.jpeg",
+    "alt": "Industrial gearbox assembly"
+  },
+  {
+    "name": "Joint Degree",
+    "imagePath": "modified/Joint Degree.jpeg",
+    "alt": "Industrial joint degree component"
+  },
+  {
+    "name": "Roller Shaft",
+    "imagePath": "modified/Roller Shaft.jpeg",
+    "alt": "Industrial roller shaft component"
+  },
+  {
+    "name": "Shafts",
+    "imagePath": "modified/Shafts.jpeg",
+    "alt": "Industrial mechanical shafts"
+  }
+]
