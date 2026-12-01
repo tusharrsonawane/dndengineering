@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Bush",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Bush.png",
+    "alt": "Bush Machined Component"
+  },
+  {
+    "name": "Coupling",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Coupling.png",
+    "alt": "Coupling Component"
+  },
+  {
+    "name": "Degree Sleeves",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Degree%20Sleeves.png",
+    "alt": "Degree Sleeves Component"
+  },
+  {
+    "name": "Flange",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Flange.png",
+    "alt": "Flange Component"
+  },
+  {
+    "name": "Gear Box",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Gear%20Box.png",
+    "alt": "Gear Box Component"
+  },
+  {
+    "name": "Joint Degree",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Joint%20Degree.png",
+    "alt": "Joint Degree Component"
+  },
+  {
+    "name": "Roller Shaft",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Roller%20Shaft.png",
+    "alt": "Roller Shaft Component"
+  },
+  {
+    "name": "Shafts",
+    "path": "https://raw.githubusercontent.com/tusharrsonawane/dndengineering/main/job_images/Shafts.png",
+    "alt": "Shaft Components"
+  }
+]
